@@ -25,12 +25,12 @@ This portfolio contains my prompt experiments, AI-assisted coding notes, product
 
 The app's default Groq model is `openai/gpt-oss-120b`. The AI prompt loader now resolves templates from the project's `prompt/` directory. Local input and analytics checks are documented; interactive UI and Groq response checks, plus deployment, remain pending.
 
-- **Live app:** Not deployed yet.
+- **Live app:** [AI-50 Ride-Hailing Trip Analyzer](https://app-template-kit-44611251-puwnvmoyzvae5jreywc5s2.streamlit.app/)
 - **Test evidence:** See [the test log](./4-mini-project/test-log.md); local analytics/input checks are recorded, while UI and Groq API checks remain pending.
 
 ## Before submission
 
 - Run and score all five prompt experiments; update their results and the score sheet.
 - Complete the remaining UI and AI tests; record failures and the prompt-improvement retest.
-- Deploy the app on Streamlit Community Cloud and replace the live-app status above with its URL.
+- Verify the deployed app and its functionality.
 - Complete the personal reflection based on my actual experience.
